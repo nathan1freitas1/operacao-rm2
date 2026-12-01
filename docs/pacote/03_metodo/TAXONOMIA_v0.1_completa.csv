@@ -1,0 +1,123 @@
+﻿CODIGO,NIVEL,CODIGO_PAI,CATEGORIA,SUBCATEGORIA,HABILIDADE
+POR-01,CATEGORIA,,Interpretação e compreensão textual,,
+POR-01.01,SUBCATEGORIA,POR-01,Interpretação e compreensão textual,Compreensão global,
+POR-01.01.01,HABILIDADE,POR-01.01,Interpretação e compreensão textual,Compreensão global,Identificar a ideia central ou o tema do texto
+POR-01.01.02,HABILIDADE,POR-01.01,Interpretação e compreensão textual,Compreensão global,Identificar o objetivo comunicativo do texto
+POR-01.01.03,HABILIDADE,POR-01.01,Interpretação e compreensão textual,Compreensão global,Reconhecer o tipo textual predominante
+POR-01.01.04,HABILIDADE,POR-01.01,Interpretação e compreensão textual,Compreensão global,Reconhecer o gênero textual
+POR-01.02,SUBCATEGORIA,POR-01,Interpretação e compreensão textual,Compreensão de informações,
+POR-01.02.01,HABILIDADE,POR-01.02,Interpretação e compreensão textual,Compreensão de informações,Localizar informação explícita
+POR-01.02.02,HABILIDADE,POR-01.02,Interpretação e compreensão textual,Compreensão de informações,Inferir informação implícita (pressuposto e subentendido)
+POR-01.02.03,HABILIDADE,POR-01.02,Interpretação e compreensão textual,Compreensão de informações,Distinguir fato de opinião
+POR-01.02.04,HABILIDADE,POR-01.02,Interpretação e compreensão textual,Compreensão de informações,Relacionar informações entre partes do texto
+POR-01.03,SUBCATEGORIA,POR-01,Interpretação e compreensão textual,Intertextualidade e contexto,
+POR-01.03.01,HABILIDADE,POR-01.03,Interpretação e compreensão textual,Intertextualidade e contexto,Reconhecer relações intertextuais
+POR-01.03.02,HABILIDADE,POR-01.03,Interpretação e compreensão textual,Intertextualidade e contexto,"Interpretar texto não verbal ou misto (charge, tirinha, gráfico)"
+POR-02,CATEGORIA,,Ortografia,,
+POR-02.01,SUBCATEGORIA,POR-02,Ortografia,Emprego de letras,
+POR-02.01.01,HABILIDADE,POR-02.01,Ortografia,Emprego de letras,"Grafia correta de palavras (s/z, x/ch, g/j, ç/ss)"
+POR-02.01.02,HABILIDADE,POR-02.01,Ortografia,Emprego de letras,Emprego de maiúsculas e minúsculas
+POR-02.02,SUBCATEGORIA,POR-02,Ortografia,Hífen e formação gráfica,
+POR-02.02.01,HABILIDADE,POR-02.02,Ortografia,Hífen e formação gráfica,Emprego do hífen (Acordo Ortográfico vigente)
+POR-02.03,SUBCATEGORIA,POR-02,Ortografia,Homônimos e parônimos,
+POR-02.03.01,HABILIDADE,POR-02.03,Ortografia,Homônimos e parônimos,Distinguir homônimos e parônimos no contexto
+POR-03,CATEGORIA,,Acentuação,,
+POR-03.01,SUBCATEGORIA,POR-03,Acentuação,Regras de acentuação,
+POR-03.01.01,HABILIDADE,POR-03.01,Acentuação,Regras de acentuação,"Acentuação de oxítonas, paroxítonas e proparoxítonas"
+POR-03.01.02,HABILIDADE,POR-03.01,Acentuação,Regras de acentuação,"Acentuação de ditongos, hiatos e monossílabos tônicos"
+POR-03.02,SUBCATEGORIA,POR-03,Acentuação,Acento diferencial e alterações do Acordo,
+POR-03.02.01,HABILIDADE,POR-03.02,Acentuação,Acento diferencial e alterações do Acordo,Acento diferencial e regras alteradas pelo Acordo Ortográfico
+POR-04,CATEGORIA,,Pontuação,,
+POR-04.01,SUBCATEGORIA,POR-04,Pontuação,Vírgula,
+POR-04.01.01,HABILIDADE,POR-04.01,Pontuação,Vírgula,Vírgula entre termos da oração
+POR-04.01.02,HABILIDADE,POR-04.01,Pontuação,Vírgula,Vírgula entre orações
+POR-04.01.03,HABILIDADE,POR-04.01,Pontuação,Vírgula,"Vírgula com termos deslocados, vocativo e aposto"
+POR-04.02,SUBCATEGORIA,POR-04,Pontuação,Outros sinais,
+POR-04.02.01,HABILIDADE,POR-04.02,Pontuação,Outros sinais,"Ponto e vírgula, dois-pontos, travessão, parênteses e aspas"
+POR-04.02.02,HABILIDADE,POR-04.02,Pontuação,Outros sinais,Efeito de sentido da pontuação
+POR-05,CATEGORIA,,Classes de palavras,,
+POR-05.01,SUBCATEGORIA,POR-05,Classes de palavras,Classes variáveis,
+POR-05.01.01,HABILIDADE,POR-05.01,Classes de palavras,Classes variáveis,Substantivo e adjetivo: identificação e flexão
+POR-05.01.02,HABILIDADE,POR-05.01,Classes de palavras,Classes variáveis,"Pronome: classificação, emprego e referência"
+POR-05.01.03,HABILIDADE,POR-05.01,Classes de palavras,Classes variáveis,"Verbo: tempos, modos, vozes e flexão"
+POR-05.01.04,HABILIDADE,POR-05.01,Classes de palavras,Classes variáveis,Artigo e numeral
+POR-05.02,SUBCATEGORIA,POR-05,Classes de palavras,Classes invariáveis,
+POR-05.02.01,HABILIDADE,POR-05.02,Classes de palavras,Classes invariáveis,Advérbio: classificação e valor semântico
+POR-05.02.02,HABILIDADE,POR-05.02,Classes de palavras,Classes invariáveis,Preposição: valor semântico
+POR-05.02.03,HABILIDADE,POR-05.02,Classes de palavras,Classes invariáveis,Conjunção: classificação e valor semântico
+POR-05.02.04,HABILIDADE,POR-05.02,Classes de palavras,Classes invariáveis,Interjeição
+POR-05.03,SUBCATEGORIA,POR-05,Classes de palavras,Palavras de classificação múltipla,
+POR-05.03.01,HABILIDADE,POR-05.03,Classes de palavras,Palavras de classificação múltipla,"Classificação de 'que', 'se' e 'como' no contexto"
+POR-06,CATEGORIA,,Morfologia,,
+POR-06.01,SUBCATEGORIA,POR-06,Morfologia,Estrutura das palavras,
+POR-06.01.01,HABILIDADE,POR-06.01,Morfologia,Estrutura das palavras,"Identificar radical, afixos e desinências"
+POR-06.02,SUBCATEGORIA,POR-06,Morfologia,Formação das palavras,
+POR-06.02.01,HABILIDADE,POR-06.02,Morfologia,Formação das palavras,Derivação e composição
+POR-06.02.02,HABILIDADE,POR-06.02,Morfologia,Formação das palavras,"Outros processos (abreviação, sigla, onomatopeia, hibridismo)"
+POR-07,CATEGORIA,,Sintaxe,,
+POR-07.01,SUBCATEGORIA,POR-07,Sintaxe,Termos da oração,
+POR-07.01.01,HABILIDADE,POR-07.01,Sintaxe,Termos da oração,Sujeito e predicado: tipos
+POR-07.01.02,HABILIDADE,POR-07.01,Sintaxe,Termos da oração,Complementos verbais e nominais
+POR-07.01.03,HABILIDADE,POR-07.01,Sintaxe,Termos da oração,"Adjunto adnominal, adjunto adverbial, aposto e vocativo"
+POR-07.01.04,HABILIDADE,POR-07.01,Sintaxe,Termos da oração,Agente da passiva e predicativo
+POR-07.02,SUBCATEGORIA,POR-07,Sintaxe,Período composto por coordenação,
+POR-07.02.01,HABILIDADE,POR-07.02,Sintaxe,Período composto por coordenação,Identificar e classificar orações coordenadas
+POR-07.03,SUBCATEGORIA,POR-07,Sintaxe,Período composto por subordinação,
+POR-07.03.01,HABILIDADE,POR-07.03,Sintaxe,Período composto por subordinação,Identificar oração subordinada substantiva
+POR-07.03.02,HABILIDADE,POR-07.03,Sintaxe,Período composto por subordinação,Identificar oração subordinada adjetiva (restritiva e explicativa)
+POR-07.03.03,HABILIDADE,POR-07.03,Sintaxe,Período composto por subordinação,Identificar oração subordinada adverbial
+POR-07.03.04,HABILIDADE,POR-07.03,Sintaxe,Período composto por subordinação,Orações reduzidas
+POR-07.04,SUBCATEGORIA,POR-07,Sintaxe,Colocação pronominal,
+POR-07.04.01,HABILIDADE,POR-07.04,Sintaxe,Colocação pronominal,"Próclise, mesóclise e ênclise"
+POR-08,CATEGORIA,,Concordância verbal,,
+POR-08.01,SUBCATEGORIA,POR-08,Concordância verbal,Regra geral e casos especiais,
+POR-08.01.01,HABILIDADE,POR-08.01,Concordância verbal,Regra geral e casos especiais,Concordância com sujeito simples e composto
+POR-08.01.02,HABILIDADE,POR-08.01,Concordância verbal,Regra geral e casos especiais,"Concordância com verbos impessoais (haver, fazer)"
+POR-08.01.03,HABILIDADE,POR-08.01,Concordância verbal,Regra geral e casos especiais,Concordância com a partícula 'se'
+POR-08.01.04,HABILIDADE,POR-08.01,Concordância verbal,Regra geral e casos especiais,"Concordância com expressões partitivas, percentuais e coletivos"
+POR-09,CATEGORIA,,Concordância nominal,,
+POR-09.01,SUBCATEGORIA,POR-09,Concordância nominal,Regra geral e casos especiais,
+POR-09.01.01,HABILIDADE,POR-09.01,Concordância nominal,Regra geral e casos especiais,Concordância do adjetivo com um ou mais substantivos
+POR-09.01.02,HABILIDADE,POR-09.01,Concordância nominal,Regra geral e casos especiais,"Casos especiais (anexo, obrigado, meio, bastante, mesmo, é proibido)"
+POR-10,CATEGORIA,,Regência verbal,,
+POR-10.01,SUBCATEGORIA,POR-10,Regência verbal,Transitividade e preposição,
+POR-10.01.01,HABILIDADE,POR-10.01,Regência verbal,Transitividade e preposição,"Regência de verbos de uso frequente (assistir, aspirar, visar, implicar, preferir)"
+POR-10.01.02,HABILIDADE,POR-10.01,Regência verbal,Transitividade e preposição,Regência e pronome relativo (preposição antes do relativo)
+POR-11,CATEGORIA,,Regência nominal,,
+POR-11.01,SUBCATEGORIA,POR-11,Regência nominal,Nomes e preposições,
+POR-11.01.01,HABILIDADE,POR-11.01,Regência nominal,Nomes e preposições,"Regência de substantivos, adjetivos e advérbios"
+POR-12,CATEGORIA,,Crase,,
+POR-12.01,SUBCATEGORIA,POR-12,Crase,Emprego do acento grave,
+POR-12.01.01,HABILIDADE,POR-12.01,Crase,Emprego do acento grave,Casos obrigatórios
+POR-12.01.02,HABILIDADE,POR-12.01,Crase,Emprego do acento grave,Casos proibidos
+POR-12.01.03,HABILIDADE,POR-12.01,Crase,Emprego do acento grave,Casos facultativos
+POR-13,CATEGORIA,,Semântica,,
+POR-13.01,SUBCATEGORIA,POR-13,Semântica,Significação das palavras,
+POR-13.01.01,HABILIDADE,POR-13.01,Semântica,Significação das palavras,Sinonímia e antonímia
+POR-13.01.02,HABILIDADE,POR-13.01,Semântica,Significação das palavras,Polissemia e ambiguidade
+POR-13.01.03,HABILIDADE,POR-13.01,Semântica,Significação das palavras,Denotação e conotação
+POR-13.01.04,HABILIDADE,POR-13.01,Semântica,Significação das palavras,Sentido de palavra ou expressão no contexto
+POR-14,CATEGORIA,,Coesão e coerência,,
+POR-14.01,SUBCATEGORIA,POR-14,Coesão e coerência,Coesão referencial,
+POR-14.01.01,HABILIDADE,POR-14.01,Coesão e coerência,Coesão referencial,Identificar o referente de pronomes e expressões (anáfora e catáfora)
+POR-14.02,SUBCATEGORIA,POR-14,Coesão e coerência,Coesão sequencial,
+POR-14.02.01,HABILIDADE,POR-14.02,Coesão e coerência,Coesão sequencial,Valor semântico de conectivos
+POR-14.02.02,HABILIDADE,POR-14.02,Coesão e coerência,Coesão sequencial,Substituição de conectivo mantendo o sentido
+POR-14.03,SUBCATEGORIA,POR-14,Coesão e coerência,Coerência,
+POR-14.03.01,HABILIDADE,POR-14.03,Coesão e coerência,Coerência,Identificar incoerência ou contradição
+POR-14.03.02,HABILIDADE,POR-14.03,Coesão e coerência,Coerência,Progressão textual
+POR-15,CATEGORIA,,Reescrita de frases,,
+POR-15.01,SUBCATEGORIA,POR-15,Reescrita de frases,Equivalência de sentido,
+POR-15.01.01,HABILIDADE,POR-15.01,Reescrita de frases,Equivalência de sentido,Reescrita mantendo sentido e correção
+POR-15.01.02,HABILIDADE,POR-15.01,Reescrita de frases,Equivalência de sentido,Transposição de voz (ativa e passiva)
+POR-15.01.03,HABILIDADE,POR-15.01,Reescrita de frases,Equivalência de sentido,Discurso direto e indireto
+POR-16,CATEGORIA,,Figuras de linguagem,,
+POR-16.01,SUBCATEGORIA,POR-16,Figuras de linguagem,Figuras,
+POR-16.01.01,HABILIDADE,POR-16.01,Figuras de linguagem,Figuras,"Figuras de palavra (metáfora, metonímia, comparação)"
+POR-16.01.02,HABILIDADE,POR-16.01,Figuras de linguagem,Figuras,"Figuras de pensamento (ironia, antítese, eufemismo, hipérbole, prosopopeia)"
+POR-16.01.03,HABILIDADE,POR-16.01,Figuras de linguagem,Figuras,"Figuras de sintaxe (elipse, zeugma, pleonasmo, anáfora)"
+POR-16.02,SUBCATEGORIA,POR-16,Figuras de linguagem,Funções da linguagem,
+POR-16.02.01,HABILIDADE,POR-16.02,Figuras de linguagem,Funções da linguagem,Identificar a função da linguagem predominante
+POR-17,CATEGORIA,,Outros conteúdos,,
+POR-17.01,SUBCATEGORIA,POR-17,Outros conteúdos,A definir,
+POR-17.01.01,HABILIDADE,POR-17.01,Outros conteúdos,A definir,Conteúdo identificado nas provas ou editais sem categoria acima (usar com 'Revisão necessária')

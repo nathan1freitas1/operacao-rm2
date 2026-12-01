@@ -1,0 +1,609 @@
+{
+  "versao": "0.1",
+  "status": "PROPOSTA — não validada contra o Anexo IV (AC 05/2026) nem o Apêndice V (AC 8/2025)",
+  "assuntos": [
+    {
+      "codigo": "POR-01",
+      "assunto": "Interpretação e compreensão textual",
+      "no_app": true,
+      "subcategorias": [
+        {
+          "codigo": "POR-01.01",
+          "nome": "Compreensão global",
+          "habilidades": [
+            {
+              "codigo": "POR-01.01.01",
+              "nome": "Identificar a ideia central ou o tema do texto"
+            },
+            {
+              "codigo": "POR-01.01.02",
+              "nome": "Identificar o objetivo comunicativo do texto"
+            },
+            {
+              "codigo": "POR-01.01.03",
+              "nome": "Reconhecer o tipo textual predominante"
+            },
+            {
+              "codigo": "POR-01.01.04",
+              "nome": "Reconhecer o gênero textual"
+            }
+          ]
+        },
+        {
+          "codigo": "POR-01.02",
+          "nome": "Compreensão de informações",
+          "habilidades": [
+            {
+              "codigo": "POR-01.02.01",
+              "nome": "Localizar informação explícita"
+            },
+            {
+              "codigo": "POR-01.02.02",
+              "nome": "Inferir informação implícita (pressuposto e subentendido)"
+            },
+            {
+              "codigo": "POR-01.02.03",
+              "nome": "Distinguir fato de opinião"
+            },
+            {
+              "codigo": "POR-01.02.04",
+              "nome": "Relacionar informações entre partes do texto"
+            }
+          ]
+        },
+        {
+          "codigo": "POR-01.03",
+          "nome": "Intertextualidade e contexto",
+          "habilidades": [
+            {
+              "codigo": "POR-01.03.01",
+              "nome": "Reconhecer relações intertextuais"
+            },
+            {
+              "codigo": "POR-01.03.02",
+              "nome": "Interpretar texto não verbal ou misto (charge, tirinha, gráfico)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "codigo": "POR-02",
+      "assunto": "Ortografia",
+      "no_app": true,
+      "subcategorias": [
+        {
+          "codigo": "POR-02.01",
+          "nome": "Emprego de letras",
+          "habilidades": [
+            {
+              "codigo": "POR-02.01.01",
+              "nome": "Grafia correta de palavras (s/z, x/ch, g/j, ç/ss)"
+            },
+            {
+              "codigo": "POR-02.01.02",
+              "nome": "Emprego de maiúsculas e minúsculas"
+            }
+          ]
+        },
+        {
+          "codigo": "POR-02.02",
+          "nome": "Hífen e formação gráfica",
+          "habilidades": [
+            {
+              "codigo": "POR-02.02.01",
+              "nome": "Emprego do hífen (Acordo Ortográfico vigente)"
+            }
+          ]
+        },
+        {
+          "codigo": "POR-02.03",
+          "nome": "Homônimos e parônimos",
+          "habilidades": [
+            {
+              "codigo": "POR-02.03.01",
+              "nome": "Distinguir homônimos e parônimos no contexto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "codigo": "POR-03",
+      "assunto": "Acentuação",
+      "no_app": true,
+      "subcategorias": [
+        {
+          "codigo": "POR-03.01",
+          "nome": "Regras de acentuação",
+          "habilidades": [
+            {
+              "codigo": "POR-03.01.01",
+              "nome": "Acentuação de oxítonas, paroxítonas e proparoxítonas"
+            },
+            {
+              "codigo": "POR-03.01.02",
+              "nome": "Acentuação de ditongos, hiatos e monossílabos tônicos"
+            }
+          ]
+        },
+        {
+          "codigo": "POR-03.02",
+          "nome": "Acento diferencial e alterações do Acordo",
+          "habilidades": [
+            {
+              "codigo": "POR-03.02.01",
+              "nome": "Acento diferencial e regras alteradas pelo Acordo Ortográfico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "codigo": "POR-04",
+      "assunto": "Pontuação",
+      "no_app": true,
+      "subcategorias": [
+        {
+          "codigo": "POR-04.01",
+          "nome": "Vírgula",
+          "habilidades": [
+            {
+              "codigo": "POR-04.01.01",
+              "nome": "Vírgula entre termos da oração"
+            },
+            {
+              "codigo": "POR-04.01.02",
+              "nome": "Vírgula entre orações"
+            },
+            {
+              "codigo": "POR-04.01.03",
+              "nome": "Vírgula com termos deslocados, vocativo e aposto"
+            }
+          ]
+        },
+        {
+          "codigo": "POR-04.02",
+          "nome": "Outros sinais",
+          "habilidades": [
+            {
+              "codigo": "POR-04.02.01",
+              "nome": "Ponto e vírgula, dois-pontos, travessão, parênteses e aspas"
+            },
+            {
+              "codigo": "POR-04.02.02",
+              "nome": "Efeito de sentido da pontuação"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "codigo": "POR-05",
+      "assunto": "Classes de palavras",
+      "no_app": true,
+      "subcategorias": [
+        {
+          "codigo": "POR-05.01",
+          "nome": "Classes variáveis",
+          "habilidades": [
+            {
+              "codigo": "POR-05.01.01",
+              "nome": "Substantivo e adjetivo: identificação e flexão"
+            },
+            {
+              "codigo": "POR-05.01.02",
+              "nome": "Pronome: classificação, emprego e referência"
+            },
+            {
+              "codigo": "POR-05.01.03",
+              "nome": "Verbo: tempos, modos, vozes e flexão"
+            },
+            {
+              "codigo": "POR-05.01.04",
+              "nome": "Artigo e numeral"
+            }
+          ]
+        },
+        {
+          "codigo": "POR-05.02",
+          "nome": "Classes invariáveis",
+          "habilidades": [
+            {
+              "codigo": "POR-05.02.01",
+              "nome": "Advérbio: classificação e valor semântico"
+            },
+            {
+              "codigo": "POR-05.02.02",
+              "nome": "Preposição: valor semântico"
+            },
+            {
+              "codigo": "POR-05.02.03",
+              "nome": "Conjunção: classificação e valor semântico"
+            },
+            {
+              "codigo": "POR-05.02.04",
+              "nome": "Interjeição"
+            }
+          ]
+        },
+        {
+          "codigo": "POR-05.03",
+          "nome": "Palavras de classificação múltipla",
+          "habilidades": [
+            {
+              "codigo": "POR-05.03.01",
+              "nome": "Classificação de 'que', 'se' e 'como' no contexto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "codigo": "POR-06",
+      "assunto": "Morfologia",
+      "no_app": true,
+      "subcategorias": [
+        {
+          "codigo": "POR-06.01",
+          "nome": "Estrutura das palavras",
+          "habilidades": [
+            {
+              "codigo": "POR-06.01.01",
+              "nome": "Identificar radical, afixos e desinências"
+            }
+          ]
+        },
+        {
+          "codigo": "POR-06.02",
+          "nome": "Formação das palavras",
+          "habilidades": [
+            {
+              "codigo": "POR-06.02.01",
+              "nome": "Derivação e composição"
+            },
+            {
+              "codigo": "POR-06.02.02",
+              "nome": "Outros processos (abreviação, sigla, onomatopeia, hibridismo)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "codigo": "POR-07",
+      "assunto": "Sintaxe",
+      "no_app": true,
+      "subcategorias": [
+        {
+          "codigo": "POR-07.01",
+          "nome": "Termos da oração",
+          "habilidades": [
+            {
+              "codigo": "POR-07.01.01",
+              "nome": "Sujeito e predicado: tipos"
+            },
+            {
+              "codigo": "POR-07.01.02",
+              "nome": "Complementos verbais e nominais"
+            },
+            {
+              "codigo": "POR-07.01.03",
+              "nome": "Adjunto adnominal, adjunto adverbial, aposto e vocativo"
+            },
+            {
+              "codigo": "POR-07.01.04",
+              "nome": "Agente da passiva e predicativo"
+            }
+          ]
+        },
+        {
+          "codigo": "POR-07.02",
+          "nome": "Período composto por coordenação",
+          "habilidades": [
+            {
+              "codigo": "POR-07.02.01",
+              "nome": "Identificar e classificar orações coordenadas"
+            }
+          ]
+        },
+        {
+          "codigo": "POR-07.03",
+          "nome": "Período composto por subordinação",
+          "habilidades": [
+            {
+              "codigo": "POR-07.03.01",
+              "nome": "Identificar oração subordinada substantiva"
+            },
+            {
+              "codigo": "POR-07.03.02",
+              "nome": "Identificar oração subordinada adjetiva (restritiva e explicativa)"
+            },
+            {
+              "codigo": "POR-07.03.03",
+              "nome": "Identificar oração subordinada adverbial"
+            },
+            {
+              "codigo": "POR-07.03.04",
+              "nome": "Orações reduzidas"
+            }
+          ]
+        },
+        {
+          "codigo": "POR-07.04",
+          "nome": "Colocação pronominal",
+          "habilidades": [
+            {
+              "codigo": "POR-07.04.01",
+              "nome": "Próclise, mesóclise e ênclise"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "codigo": "POR-08",
+      "assunto": "Concordância verbal",
+      "no_app": true,
+      "subcategorias": [
+        {
+          "codigo": "POR-08.01",
+          "nome": "Regra geral e casos especiais",
+          "habilidades": [
+            {
+              "codigo": "POR-08.01.01",
+              "nome": "Concordância com sujeito simples e composto"
+            },
+            {
+              "codigo": "POR-08.01.02",
+              "nome": "Concordância com verbos impessoais (haver, fazer)"
+            },
+            {
+              "codigo": "POR-08.01.03",
+              "nome": "Concordância com a partícula 'se'"
+            },
+            {
+              "codigo": "POR-08.01.04",
+              "nome": "Concordância com expressões partitivas, percentuais e coletivos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "codigo": "POR-09",
+      "assunto": "Concordância nominal",
+      "no_app": true,
+      "subcategorias": [
+        {
+          "codigo": "POR-09.01",
+          "nome": "Regra geral e casos especiais",
+          "habilidades": [
+            {
+              "codigo": "POR-09.01.01",
+              "nome": "Concordância do adjetivo com um ou mais substantivos"
+            },
+            {
+              "codigo": "POR-09.01.02",
+              "nome": "Casos especiais (anexo, obrigado, meio, bastante, mesmo, é proibido)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "codigo": "POR-10",
+      "assunto": "Regência verbal",
+      "no_app": true,
+      "subcategorias": [
+        {
+          "codigo": "POR-10.01",
+          "nome": "Transitividade e preposição",
+          "habilidades": [
+            {
+              "codigo": "POR-10.01.01",
+              "nome": "Regência de verbos de uso frequente (assistir, aspirar, visar, implicar, preferir)"
+            },
+            {
+              "codigo": "POR-10.01.02",
+              "nome": "Regência e pronome relativo (preposição antes do relativo)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "codigo": "POR-11",
+      "assunto": "Regência nominal",
+      "no_app": true,
+      "subcategorias": [
+        {
+          "codigo": "POR-11.01",
+          "nome": "Nomes e preposições",
+          "habilidades": [
+            {
+              "codigo": "POR-11.01.01",
+              "nome": "Regência de substantivos, adjetivos e advérbios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "codigo": "POR-12",
+      "assunto": "Crase",
+      "no_app": true,
+      "subcategorias": [
+        {
+          "codigo": "POR-12.01",
+          "nome": "Emprego do acento grave",
+          "habilidades": [
+            {
+              "codigo": "POR-12.01.01",
+              "nome": "Casos obrigatórios"
+            },
+            {
+              "codigo": "POR-12.01.02",
+              "nome": "Casos proibidos"
+            },
+            {
+              "codigo": "POR-12.01.03",
+              "nome": "Casos facultativos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "codigo": "POR-13",
+      "assunto": "Semântica",
+      "no_app": true,
+      "subcategorias": [
+        {
+          "codigo": "POR-13.01",
+          "nome": "Significação das palavras",
+          "habilidades": [
+            {
+              "codigo": "POR-13.01.01",
+              "nome": "Sinonímia e antonímia"
+            },
+            {
+              "codigo": "POR-13.01.02",
+              "nome": "Polissemia e ambiguidade"
+            },
+            {
+              "codigo": "POR-13.01.03",
+              "nome": "Denotação e conotação"
+            },
+            {
+              "codigo": "POR-13.01.04",
+              "nome": "Sentido de palavra ou expressão no contexto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "codigo": "POR-14",
+      "assunto": "Coesão e coerência",
+      "no_app": true,
+      "subcategorias": [
+        {
+          "codigo": "POR-14.01",
+          "nome": "Coesão referencial",
+          "habilidades": [
+            {
+              "codigo": "POR-14.01.01",
+              "nome": "Identificar o referente de pronomes e expressões (anáfora e catáfora)"
+            }
+          ]
+        },
+        {
+          "codigo": "POR-14.02",
+          "nome": "Coesão sequencial",
+          "habilidades": [
+            {
+              "codigo": "POR-14.02.01",
+              "nome": "Valor semântico de conectivos"
+            },
+            {
+              "codigo": "POR-14.02.02",
+              "nome": "Substituição de conectivo mantendo o sentido"
+            }
+          ]
+        },
+        {
+          "codigo": "POR-14.03",
+          "nome": "Coerência",
+          "habilidades": [
+            {
+              "codigo": "POR-14.03.01",
+              "nome": "Identificar incoerência ou contradição"
+            },
+            {
+              "codigo": "POR-14.03.02",
+              "nome": "Progressão textual"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "codigo": "POR-15",
+      "assunto": "Reescrita de frases",
+      "no_app": true,
+      "subcategorias": [
+        {
+          "codigo": "POR-15.01",
+          "nome": "Equivalência de sentido",
+          "habilidades": [
+            {
+              "codigo": "POR-15.01.01",
+              "nome": "Reescrita mantendo sentido e correção"
+            },
+            {
+              "codigo": "POR-15.01.02",
+              "nome": "Transposição de voz (ativa e passiva)"
+            },
+            {
+              "codigo": "POR-15.01.03",
+              "nome": "Discurso direto e indireto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "codigo": "POR-16",
+      "assunto": "Figuras de linguagem",
+      "no_app": true,
+      "subcategorias": [
+        {
+          "codigo": "POR-16.01",
+          "nome": "Figuras",
+          "habilidades": [
+            {
+              "codigo": "POR-16.01.01",
+              "nome": "Figuras de palavra (metáfora, metonímia, comparação)"
+            },
+            {
+              "codigo": "POR-16.01.02",
+              "nome": "Figuras de pensamento (ironia, antítese, eufemismo, hipérbole, prosopopeia)"
+            },
+            {
+              "codigo": "POR-16.01.03",
+              "nome": "Figuras de sintaxe (elipse, zeugma, pleonasmo, anáfora)"
+            }
+          ]
+        },
+        {
+          "codigo": "POR-16.02",
+          "nome": "Funções da linguagem",
+          "habilidades": [
+            {
+              "codigo": "POR-16.02.01",
+              "nome": "Identificar a função da linguagem predominante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "codigo": "POR-17",
+      "assunto": "Outros conteúdos",
+      "no_app": false,
+      "subcategorias": [
+        {
+          "codigo": "POR-17.01",
+          "nome": "A definir",
+          "habilidades": [
+            {
+              "codigo": "POR-17.01.01",
+              "nome": "Conteúdo identificado nas provas ou editais sem categoria acima (usar com 'Revisão necessária')"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

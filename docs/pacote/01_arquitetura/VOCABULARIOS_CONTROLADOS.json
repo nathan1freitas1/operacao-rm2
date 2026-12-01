@@ -1,0 +1,96 @@
+{
+  "ORIGEM": [
+    "RM2 Oficial",
+    "RM2 Praça",
+    "Outro concurso MB",
+    "Inédita IA"
+  ],
+  "MODALIDADE": [
+    "RM2 Oficial",
+    "RM2 Praça",
+    "Ambas"
+  ],
+  "DISTRITO_NAVAL": [
+    "1º DN",
+    "2º DN",
+    "3º DN",
+    "4º DN",
+    "5º DN",
+    "6º DN",
+    "7º DN",
+    "8º DN",
+    "9º DN",
+    "N/A",
+    "PENDENTE"
+  ],
+  "LETRA": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "Anulada",
+    "PENDENTE"
+  ],
+  "SIM_NAO": [
+    "SIM",
+    "NÃO",
+    "PENDENTE"
+  ],
+  "SITUACAO_QUESTAO": [
+    "Válida",
+    "Anulada",
+    "Gabarito alterado",
+    "PENDENTE"
+  ],
+  "TIPO_RACIOCINIO": [
+    "Reconhecimento de regra",
+    "Aplicação de regra",
+    "Análise de contexto",
+    "Inferência",
+    "Reescrita/transformação",
+    "Comparação de alternativas"
+  ],
+  "DIFICULDADE_ESTIMADA": [
+    "Fácil",
+    "Média",
+    "Difícil"
+  ],
+  "STATUS_EXTRACAO": [
+    "Pendente",
+    "Extraída",
+    "Extraída com problemas",
+    "Conferida"
+  ],
+  "STATUS_CLASSIFICACAO": [
+    "Pendente",
+    "Sugerida (IA)",
+    "Classificada",
+    "Revisão necessária"
+  ],
+  "STATUS_VALIDACAO": [
+    "Pendente",
+    "Validada",
+    "Rejeitada",
+    "Revisão necessária"
+  ],
+  "TIPO_PROBLEMA": [
+    "Questão anulada",
+    "Gabarito retificado",
+    "Divergência preliminar x definitivo",
+    "Repetida na mesma prova",
+    "Repetida entre anos",
+    "Repetida entre modalidades",
+    "Semelhante em outro concurso MB",
+    "Fora do programa vigente",
+    "Depende de imagem/gráfico/tabela",
+    "Problema de digitalização/leitura",
+    "Possível erro no documento original",
+    "Outro"
+  ],
+  "STATUS_PROBLEMA": [
+    "Aberto",
+    "Em análise",
+    "Decidido"
+  ]
+}

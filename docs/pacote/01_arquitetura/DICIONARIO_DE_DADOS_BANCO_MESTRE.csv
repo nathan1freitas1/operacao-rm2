@@ -1,0 +1,49 @@
+﻿COLUNA,GRUPO,TIPO,OBRIGATORIA,REGRA,EXEMPLO_FORMATO
+ID_QUESTAO,Identificação,Texto,SIM,ID permanente. Histórica: Q-<ID_PROVA sem 'PRV-'>-<nº 3 dígitos>. Inédita IA: Q-IA-<6 dígitos>. Nunca reutilizar.,Q-OF-2025-1DN-017
+ID_PROVA,Identificação,Texto,SIM (exceto IA),ID da prova na MATRIZ_GERAL_PROVAS. Vazio só para ORIGEM = Inédita IA.,PRV-OF-2025-1DN
+ORIGEM,Identificação,Lista,SIM,RM2 Oficial | RM2 Praça | Outro concurso MB | Inédita IA. Nunca misturar.,RM2 Oficial
+ANO,Identificação,Número,SIM (exceto IA),Ano de aplicação da prova.,2025
+MODALIDADE,Identificação,Lista,SIM,Modalidade a que a questão se destina no app.,RM2 Oficial
+TIPO_CONCURSO,Identificação,Texto,SIM,"Nome do processo seletivo (ex.: SMV Oficial RM2; para outros concursos, o nome do concurso).",SMV Oficial RM2
+DISTRITO_NAVAL,Identificação,Lista,SIM (exceto IA),DN que aplicou a prova.,1º DN
+NUMERO_ORIGINAL,Identificação,Número,SIM (exceto IA),Número da questão no caderno original.,17
+DISCIPLINA,Conteúdo (classificação da plataforma),Texto,SIM,"Língua Portuguesa (outras disciplinas, se surgirem, são registradas mas não entram no app do MVP).",Língua Portuguesa
+COD_TAXONOMIA,Conteúdo (classificação da plataforma),Lista (aba TAXONOMIA),SIM ao classificar,"Código do nível mais específico conhecido (habilidade, se possível).",POR-07.03.03
+CONTEUDO_PRINCIPAL,Conteúdo (classificação da plataforma),Texto,SIM ao classificar,Categoria da TAXONOMIA correspondente ao código.,Sintaxe
+SUBCONTEUDO,Conteúdo (classificação da plataforma),Texto,SIM ao classificar,Subcategoria da TAXONOMIA.,Período composto por subordinação
+COMPETENCIA_AVALIADA,Conteúdo (classificação da plataforma),Texto,SIM ao classificar,Habilidade específica da TAXONOMIA.,Identificar oração subordinada adverbial
+TIPO_RACIOCINIO,Conteúdo (classificação da plataforma),Lista,Não,Tipo de operação mental exigida.,Aplicação de regra
+DIFICULDADE_ESTIMADA,Conteúdo (classificação da plataforma),Lista,Não,Estimativa da equipe; recalibrar com dados de acerto dos usuários.,Média
+ID_TEXTO_BASE,Questão (texto),Texto,Se houver,ID na aba TEXTOS_BASE. Um texto pode servir a várias questões.,TXT-OF-2025-1DN-01
+ENUNCIADO_ORIGINAL,Questão (texto),Texto longo,SIM,"Texto exatamente como no documento, sem correções.",PENDENTE
+ENUNCIADO_TRATADO,Questão (texto),Texto longo,Não,Texto para o app: só ajustes de formatação. Ajuste de conteúdo exige nota em OBSERVACOES.,
+ALT_A_ORIGINAL,Questão (texto),Texto,SIM,Alternativa A exatamente como no documento.,PENDENTE
+ALT_B_ORIGINAL,Questão (texto),Texto,SIM,Alternativa B exatamente como no documento.,PENDENTE
+ALT_C_ORIGINAL,Questão (texto),Texto,SIM,Alternativa C exatamente como no documento.,PENDENTE
+ALT_D_ORIGINAL,Questão (texto),Texto,SIM,Alternativa D exatamente como no documento.,PENDENTE
+ALT_E_ORIGINAL,Questão (texto),Texto,SIM,Alternativa E exatamente como no documento.,PENDENTE
+ALT_A_TRATADA,Questão (texto),Texto,Não,Alternativa A tratada para o app (só formatação).,
+ALT_B_TRATADA,Questão (texto),Texto,Não,Alternativa B tratada para o app (só formatação).,
+ALT_C_TRATADA,Questão (texto),Texto,Não,Alternativa C tratada para o app (só formatação).,
+ALT_D_TRATADA,Questão (texto),Texto,Não,Alternativa D tratada para o app (só formatação).,
+ALT_E_TRATADA,Questão (texto),Texto,Não,Alternativa E tratada para o app (só formatação).,
+TEM_IMAGEM_GRAFICO,Questão (texto),Lista,SIM,"SIM se a questão depende de imagem, gráfico, tabela ou elemento visual.",NÃO
+RECURSO_VISUAL_NECESSARIO,Questão (texto),Texto,Se SIM,Descrição do recurso e nome do recorte de imagem.,Charge na p. 3 (recorte Q-...-017.png)
+GABARITO_PRELIMINAR,Gabarito,Lista,Se houver,Letra do gabarito preliminar.,C
+GABARITO_DEFINITIVO,Gabarito,Lista,SIM para publicar,Letra do gabarito definitivo (ou retificado).,C
+SITUACAO_QUESTAO,Gabarito,Lista,SIM,Válida | Anulada | Gabarito alterado | PENDENTE.,Válida
+ANULADA,Gabarito,Lista,SIM,SIM | NÃO | PENDENTE.,NÃO
+RETIFICADA,Gabarito,Lista,SIM,SIM se houve retificação do gabarito.,NÃO
+FONTE_GABARITO,Gabarito,Texto,SIM,ID_DOC do gabarito e página.,"DOC-0012, p. 1"
+OBS_DIVERGENCIA_GABARITO,Gabarito,Texto,Se houver,"Diferença entre preliminar e definitivo, motivo informado.",
+EXPLICACAO_RESPOSTA,Conteúdo didático da plataforma (não oficial),Texto longo,Não (MVP: SIM para publicar),Explicação didática escrita pela plataforma. Não é texto oficial.,
+EXPLICACAO_DISTRATORES,Conteúdo didático da plataforma (não oficial),Texto longo,Não,Por que cada alternativa incorreta está errada. Não é texto oficial.,
+NOME_ARQUIVO_ORIGINAL,Rastreabilidade,Texto,SIM,"Nome do arquivo de onde a questão foi extraída, sem alteração.",
+ID_DOC,Rastreabilidade,Texto,SIM,ID do arquivo no INVENTARIO_DOCUMENTAL.,DOC-0010
+PAGINA_PROVA,Rastreabilidade,Número,SIM,Página do PDF onde a questão está.,4
+FONTE_DOCUMENTAL,Rastreabilidade,Texto,SIM,"Origem do arquivo (site oficial, data de obtenção).",
+STATUS_EXTRACAO,Rastreabilidade,Lista,SIM,Pendente | Extraída | Extraída com problemas | Conferida.,Conferida
+STATUS_CLASSIFICACAO,Rastreabilidade,Lista,SIM,Pendente | Sugerida (IA) | Classificada | Revisão necessária.,Classificada
+STATUS_VALIDACAO,Rastreabilidade,Lista,SIM,Pendente | Validada | Rejeitada | Revisão necessária.,Validada
+DUPLICATA_DE,Rastreabilidade,Texto,Se houver,ID de questão igual ou muito semelhante. Não excluir: registrar também na aba PROBLEMAS.,
+OBSERVACOES,Rastreabilidade,Texto,Não,Qualquer decisão ou dúvida.,
